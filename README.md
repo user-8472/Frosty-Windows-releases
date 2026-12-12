@@ -1,5 +1,7 @@
 # Frosty Windows
 
+Know before it's time to go.
+
 Frosty Windows tells you the night before if you'll need to scrape frost off your car in the
 morning. On frosty mornings, it can ring an extra alarm a set time before you need to start
 scraping. Then you have time to scrape before you leave. It's free, with no ads and no tracking.
@@ -7,39 +9,18 @@ No account needed.
 
 > **Android phones only.** There's no iPhone version.
 
-## Get it from Google Play (testing now)
+## Get it from Google Play
 
-Frosty Windows is being tested on Google Play before it opens to everyone. Joining takes three
-steps. Do them all on your Android phone, signed in with **the Google account you use on that
-phone**.
+The easiest way: **[Frosty Windows on Google Play](https://play.google.com/store/apps/details?id=com.frostywindows.app)**.
+Google Play keeps it up to date for you.
 
-1. **Join the testers group.** Open
-   **[the testers group](https://groups.google.com/g/frosty-windows-testers)** and tap
-   **Join group**. You won't get emails from it. Does it say **"You don't have permission"**? Then
-   you're not signed in. Tap **Sign in** at the top right, with the account your Play Store uses.
-   Or open the link in Chrome.
-2. **Become a tester.** Open **[Google's test page](https://play.google.com/apps/testing/com.frostywindows.app)**
-   and tap **Become a tester**.
-3. **Install it** from the Play Store:
-   **[Frosty Windows on Google Play](https://play.google.com/store/apps/details?id=com.frostywindows.app)**.
-   Google Play keeps it up to date after that. You can't find it by searching the Play Store
-   until the test is over.
-
-Does step 3 say **"Item not found"**? Wait a few minutes, then try again. After step 2, it can take a
-few minutes, sometimes longer, before a new tester can see the app. Still not there after about half
-an hour? The Play Store may be using a different Google account from the one you used in steps 1
-and 2. Tap your profile picture in the Play Store and switch accounts. More help:
-[Trouble getting set up?](https://user-8472.github.io/Frosty-Windows-releases/#join-trouble).
-Still stuck? Email **frostywindowsapp@gmail.com** with the Google account on your phone, and you'll
-be added to the test.
-
-Already using the copy from this page? Join the test the same way. Installing from Google Play keeps
-your alerts and settings.
+Already using the copy from this page? Install it from Google Play over the top. Your alerts and
+settings stay.
 
 ## Or install it directly
 
-Don't want to wait? Install it from this page instead. It takes a few more taps than a Play Store
-app, about two minutes. The steps are below.
+No Play Store, or rather not use it? Install it from this page instead. It takes a few more taps
+than a Play Store app, about two minutes, and the app updates itself. The steps are below.
 
 ### Install steps
 
